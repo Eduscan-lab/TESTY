@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login & Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Login</h2>
+    <form id="loginForm">
+      <label for="loginUsername">Username</label>
+      <input type="text" id="loginUsername" required>
+      
+      <label for="loginPassword">Password</label>
+      <input type="password" id="loginPassword" required>
+      
+      <button type="submit">Login</button>
+    </form>
+    <div id="loginMessage" class="message"></div>
+
+    <hr>
+
+    <h2>Register</h2>
+    <form id="registerForm">
+      <label for="regUsername">Username</label>
+      <input type="text" id="regUsername" required>
+      
+      <label for="regPassword">Password</label>
+      <input type="password" id="regPassword" required>
+      
+      <label for="regConfirm">Confirm Password</label>
+      <input type="password" id="regConfirm" required>
+      
+      <button type="submit">Register</button>
+    </form>
+    <div id="registerMessage" class="message"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
